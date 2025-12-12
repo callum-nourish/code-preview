@@ -1,0 +1,13 @@
+.code-preview-heading {
+  margin-bottom: 8px;
+  font-weight: 600;
+}
+
+.code-preview-content pre {
+  max-height: 60vh;
+  overflow: auto;
+  background-color: var(--background-secondary);
+  border: 1px solid var(--background-modifier-border);
+  padding: 12px;
+  border-radius: 6px;
+}

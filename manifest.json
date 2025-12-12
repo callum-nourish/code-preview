@@ -1,0 +1,10 @@
+{
+  "id": "code-preview",
+  "name": "Code Preview",
+  "version": "0.1.0",
+  "minAppVersion": "1.5.0",
+  "description": "Preview a code file by path with a selectable line range and optional line numbers.",
+  "author": "",
+  "authorUrl": "",
+  "isDesktopOnly": false
+}
